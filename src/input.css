@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+    --font-Overpass: "Overpass", sans-serif;
+    --color-Focus: hsl(25, 97%, 53%);
+    --color-White: hsl(0, 100%, 100%);
+    --color-Grey-500: hsl(217, 12%, 63%);
+    --color-Grey-900: hsl(213, 19%, 18%);
+    --color-Grey-950: hsl(216, 12%, 8%);
+    --color-gradient-start: #232a34;
+    --color-gradient-end: #181e27;
+}
+
+.score-button {
+    @apply rounded-3xl bg-Grey-900 text-Grey-500 size-10 cursor-pointer transition-colors ease-in-out duration-350  focus:bg-White focus:border-transparent focus:text-Grey-950 hover:bg-Focus hover:text-Grey-950;
+}
+
+.submit-button {
+    @apply block bg-Focus py-3 rounded-full text-sm font-bold cursor-pointer  transition-colors duration-300 ease-in-out hover:bg-White;
+}
+
+.active-class {
+    @apply bg-White text-Grey-900;
+}
+
+.hidden-card {
+    @apply hidden;
+}
